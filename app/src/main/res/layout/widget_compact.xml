@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Widget layout: drawn by the launcher, so only RemoteViews-safe views and no app theme attributes. -->
+<!-- 2x1 and wide 4x1/5x1 single-row strip; hours are hidden on 2x1 and expand from 3 to 6 on wider strips. -->
 <FrameLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@android:id/background"
@@ -74,11 +74,13 @@
             android:id="@+id/hours"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
             android:orientation="horizontal"
             android:visibility="gone">
 
             <LinearLayout
-                android:layout_width="40dp"
+                android:id="@+id/h0_slot"
+                android:layout_width="38dp"
                 android:layout_height="wrap_content"
                 android:gravity="center_horizontal"
                 android:orientation="vertical">
@@ -112,7 +114,8 @@
             </LinearLayout>
 
             <LinearLayout
-                android:layout_width="40dp"
+                android:id="@+id/h1_slot"
+                android:layout_width="38dp"
                 android:layout_height="wrap_content"
                 android:gravity="center_horizontal"
                 android:orientation="vertical">
@@ -146,7 +149,8 @@
             </LinearLayout>
 
             <LinearLayout
-                android:layout_width="40dp"
+                android:id="@+id/h2_slot"
+                android:layout_width="38dp"
                 android:layout_height="wrap_content"
                 android:gravity="center_horizontal"
                 android:orientation="vertical">
@@ -171,6 +175,114 @@
 
                 <TextView
                     android:id="@+id/h2_temp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:includeFontPadding="false"
+                    android:singleLine="true"
+                    android:textColor="@color/widget_text"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/h3_slot"
+                android:layout_width="38dp"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/h3_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:includeFontPadding="false"
+                    android:singleLine="true"
+                    android:textColor="@color/widget_sub"
+                    android:textSize="11sp" />
+
+                <ImageView
+                    android:id="@+id/h3_icon"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginBottom="2dp"
+                    android:importantForAccessibility="no"
+                    android:tint="@color/widget_text" />
+
+                <TextView
+                    android:id="@+id/h3_temp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:includeFontPadding="false"
+                    android:singleLine="true"
+                    android:textColor="@color/widget_text"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/h4_slot"
+                android:layout_width="38dp"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/h4_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:includeFontPadding="false"
+                    android:singleLine="true"
+                    android:textColor="@color/widget_sub"
+                    android:textSize="11sp" />
+
+                <ImageView
+                    android:id="@+id/h4_icon"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginBottom="2dp"
+                    android:importantForAccessibility="no"
+                    android:tint="@color/widget_text" />
+
+                <TextView
+                    android:id="@+id/h4_temp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:includeFontPadding="false"
+                    android:singleLine="true"
+                    android:textColor="@color/widget_text"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/h5_slot"
+                android:layout_width="38dp"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/h5_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:includeFontPadding="false"
+                    android:singleLine="true"
+                    android:textColor="@color/widget_sub"
+                    android:textSize="11sp" />
+
+                <ImageView
+                    android:id="@+id/h5_icon"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginBottom="2dp"
+                    android:importantForAccessibility="no"
+                    android:tint="@color/widget_text" />
+
+                <TextView
+                    android:id="@+id/h5_temp"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:includeFontPadding="false"
